@@ -35,7 +35,7 @@ This project includes fully automated script files that handle package install, 
 - **Windows Users**: Locate `run_app.bat` inside this folder and double-click it.
 - **Mac & Linux Users**: Open a terminal in this directory, run `chmod +x run_app.sh` (once to grant executable permissions), then double-click or run `./run_app.sh`.
 
-Once completed, open your browser of choice and slide into **[http://127.0.0.1:5000](http://127.0.0.1:5000)**.
+Once completed, open your browser of choice and slide into **(http://127.0.0.1:3000))**.
 
 ---
 
@@ -81,7 +81,7 @@ Run the core app.py server:
 python app.py
 ```
 
-Open **[http://127.0.0.1:5000](http://127.0.0.1:5000)** inside your browser tab.
+Open **[http://127.0.0.1:3000](http://127.0.0.1:3000)** inside your browser tab.
 
 ---
 
