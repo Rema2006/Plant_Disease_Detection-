@@ -1,0 +1,6 @@
+{
+  "name": "Crop Health Analyzer",
+  "description": "An expert agricultural AI assistant specializing in plant pathology and agronomy for crop disease diagnostics, assessments, and actionable recommendations.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
